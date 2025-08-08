@@ -1,0 +1,25 @@
+{
+  "name": "playwright-pom-typescript-starter-tutorial",
+  "version": "1.0.0",
+  "description": "[![Playwright Version](https://img.shields.io/badge/Playwright-1.42+-blue?logo=playwright)](https://playwright.dev) [![TypeScript Version](https://img.shields.io/badge/TypeScript-5.0+-3178C6?logo=typescript)](https://www.typescriptlang.org)",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/QA-Master505/playwright-pom-typescript-starter-tutorial.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/QA-Master505/playwright-pom-typescript-starter-tutorial/issues"
+  },
+  "homepage": "https://github.com/QA-Master505/playwright-pom-typescript-starter-tutorial#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.54.2",
+    "@types/node": "^24.2.1",
+    "dotenv": "^17.2.1",
+    "typescript": "^5.9.2"
+  }
+}
